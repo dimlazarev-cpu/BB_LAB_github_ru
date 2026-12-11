@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# numba JIT-кэш (машинно-зависимый, пересоздаётся автоматически)
+*.nbi
+*.nbc
+
+# PyInstaller — сборка
+build/
+dist/
+
+# пользовательские данные, создаваемые программой на ходу
+favorites.tnf
+*.log
+*.csv
+
+# экспорты GUI (ковры/анимации) — кладите вручную в screenshots/,
+# если снимок должен попасть в репозиторий
+export_*.png
+export_*.gif
+export_*.mp4
+
+# ОС / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

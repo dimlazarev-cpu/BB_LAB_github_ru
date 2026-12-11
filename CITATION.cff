@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "BB_LAB — Лаборатория охоты на бобров (Busy Beaver Laboratory)"
+message: >-
+  Десктоп-лаборатория для поиска, проверки и визуализации
+  машин Тьюринга в задаче Busy Beaver: TNF-перебор, охота на
+  случайных машинах (numba JIT), ковёр «позиция × время»,
+  анимации GIF/MP4, анализ холдаутов bbchallenge.
+type: software
+authors:
+  - name: dimlazarev-cpu
+version: "6.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/dimlazarev-cpu/BB_LAB"  # замените USERNAME после создания репозитория
+keywords:
+  - busy beaver
+  - turing machine
+  - tnf
+  - bbchallenge
+  - numba
+  - tkinter
+abstract: >-
+  BB_LAB находит машины-рекордсмены («бизи-биверов») среди машин
+  Тьюринга: полный перебор канонического TNF-дерева (BB(2)=15,
+  BB(3)=1379, BB(4)=183983 halt), охота на случайных машинах на
+  JIT-ядре с доказательными детекторами циклов, пошаговый повтор,
+  рендер ковра с экспортом PNG/GIF/MP4 и пакетный анализ
+  «нерешённых» машин bbchallenge.
